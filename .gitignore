@@ -1,27 +1,20 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# Ansible
+*.retry
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# YAML files (if sensitive or generated)
+*.yml
+*.yaml
+
+# Environment files
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
-
-# Original rules preserved
-*.log
