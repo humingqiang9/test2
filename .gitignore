@@ -1,6 +1,5 @@
-# Compiled and build artifacts
-*.ts
-angular-components/
+# Dependencies
+node_modules/
 
 # Environment
 .env
@@ -9,3 +8,12 @@ angular-components/
 
 # Editors
 .vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
