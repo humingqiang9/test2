@@ -1,55 +1,47 @@
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
 *.so
-*.so.*
-*.dylib
-
-# Executables
+*.dll
 *.exe
 *.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+*.pyc
+__pycache__/
+dist/
+build/
+target/
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# Dependencies
+node_modules/
+venv/
+.venv/
+.gradle/
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# debug information files
-*.dwo
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+
+# System/Environment files
+.DS_Store
+Thumbs.db
+
+# Coverage and cache
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
