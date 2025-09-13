@@ -1,1 +1,46 @@
-(empty — output nothing)
+# Protobuf generated files
+*.pb.go
+*.pb.h
+*.pb.cc
+*.pb.c
+*.pb.js
+*.pb.ts
+*.pb.swift
+*.pb.dart
+*.pb.java
+*.pb.py
+
+# Common ignore patterns
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+build/
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+.vscode/
+.idea/
+coverage/
+htmlcov/
+.coverage
