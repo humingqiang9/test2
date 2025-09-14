@@ -1,6 +1,8 @@
 # Compiled and build artifacts
 *.pyc
-analysis_7490.r
+__pycache__/
+*.o
+*.obj
 dist/
 build/
 
