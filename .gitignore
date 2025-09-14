@@ -1,9 +1,17 @@
+# MATLAB files
+*.m~
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-Makefile_*
+dist/
+build/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
