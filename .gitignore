@@ -1,24 +1,23 @@
+# Terraform
+*.tfvars.hcl
+
 # Compiled and build artifacts
 *.pyc
-*.pl~
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+pycache/
+*.o
+*.obj
 dist/
 build/
-target/
-.gradle/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -28,10 +27,3 @@ target/
 # Editors
 .vscode/
 .idea/
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
