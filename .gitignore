@@ -1,23 +1,25 @@
-# Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Docker
+*Dockerfile_*
 
 # Environment
 .env
 .env.local
+.env.*
 
-# Editors
+# IDEs
 .vscode/
-.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+.venv/
+venv/
