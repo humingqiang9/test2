@@ -1,46 +1,15 @@
-# Protobuf generated files
-*.pb.go
-*.pb.h
-*.pb.cc
-*.pb.c
-*.pb.js
-*.pb.ts
-*.pb.swift
-*.pb.dart
-*.pb.java
-*.pb.py
-
-# Common ignore patterns
+# Compiled and build artifacts
 *.pyc
 __pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 dist/
 build/
+
+# Dependencies
 node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-*.log
-*.tmp
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
+
+# Environment
 .env
 .env.local
-.env.*.local
+
+# Editors
 .vscode/
-.idea/
-coverage/
-htmlcov/
-.coverage
