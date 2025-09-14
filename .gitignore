@@ -1,9 +1,13 @@
-# Generated files
-gen-java/
-gen-py/
+# Temp files and scripts
+script_$(date
+script_ccTRxgoB3K.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
+.env
 .env.local
-
-# IDE
-.vscode/
+.env.*
