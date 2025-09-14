@@ -1,20 +1,26 @@
-# Ansible
-*.retry
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
 
-# YAML files (if sensitive or generated)
-*.yml
-*.yaml
+#Dependencies
+.venv/
+venv/
+node_modules/
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
+#Environment
+.env
+.env.local
+.env.*
+
+#Editors
 .vscode/
 .idea/
