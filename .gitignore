@@ -1,45 +1,27 @@
 # Compiled and build artifacts
-*.fsproj
-*.dll
-*.exe
-*.o
-*.obj
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+*.pyc
 __pycache__/
 dist/
 build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Environment
 .env
 .env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # System/Environment files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
