@@ -21,7 +21,3 @@ node_modules/
 *.log
 *.tmp
 *.swp
-
-#System files
-.DS_Store
-Thumbs.db
