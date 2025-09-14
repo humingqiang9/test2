@@ -1,0 +1,15 @@
+Scraped Page Titles
+==================================================
+
+URL: https://www.python.org
+Title: Welcome to Python.org
+
+URL: https://www.github.com
+Title: GitHub · Build and ship software on a single, collaborative platform · GitHub
+
+URL: https://httpbin.org/html
+Title: No title found
+
+URL: https://www.wikipedia.org
+Title: Wikipedia
+
