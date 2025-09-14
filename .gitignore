@@ -1,21 +1,25 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-dist/
-build/
+# R build artifacts
+*.RData
+*.RHistory
+*.Rproj.user/
+.RData
+.Rhistory
+.Rproj.user/
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
+.env.*
 
-# Editors
+# IDE/editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Original rules preserved
+*.log
